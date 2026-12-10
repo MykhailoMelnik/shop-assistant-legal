@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Data Deletion Instructions — Shop Assistant</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 800px; margin: 2rem auto; padding: 0 1rem; line-height: 1.55; color: #1a1a1a; }
+    h1, h2 { line-height: 1.25; }
+    hr { border: none; border-top: 1px solid #ddd; margin: 2.5rem 0; }
+    .meta { color: #555; font-size: 0.95rem; }
+    .box { background: #f6f8fa; border: 1px solid #e5e7eb; border-radius: 8px; padding: 1rem 1.1rem; margin: 1rem 0; }
+    code { background: #f4f4f4; padding: 0.1rem 0.35rem; border-radius: 4px; }
+    a { color: #0b57d0; }
+  </style>
+</head>
+<body>
+  <p class="meta"><a href="index.html">Shop Assistant</a> · <a href="privacy.html">Privacy Policy</a></p>
+
+  <h1>Інструкція з видалення даних</h1>
+  <p class="meta">Shop Assistant · Контакт: <a href="mailto:melnikboro@gmail.com">melnikboro@gmail.com</a></p>
+
+  <p>
+    Якщо ви писали в Instagram Direct бізнес-акаунту, підключеному до <strong>Shop Assistant</strong>,
+    ви можете попросити видалити пов’язані дані: Instagram user ID, тексти повідомлень і службові логи діалогу.
+  </p>
+
+  <div class="box">
+    <strong>Як подати запит (кроки):</strong>
+    <ol>
+      <li>Напишіть лист на <a href="mailto:melnikboro@gmail.com?subject=Data%20deletion%20request">melnikboro@gmail.com</a>.</li>
+      <li>Тема листа: <code>Data deletion request</code>.</li>
+      <li>У тексті вкажіть:
+        <ul>
+          <li>ваш Instagram username або посилання на профіль;</li>
+          <li>бізнес-акаунт магазину, якому писали (якщо знаєте);</li>
+          <li>орієнтовну дату листування.</li>
+        </ul>
+      </li>
+      <li>Ми знайдемо записи за Instagram user ID / діалогом і видалимо їх із робочої бази.</li>
+      <li>Підтвердження надішлемо у відповідь на ваш email.</li>
+    </ol>
+    <p><strong>Строк:</strong> зазвичай протягом <strong>30 днів</strong> після отримання запиту (часто швидше).</p>
+  </div>
+
+  <h2>Що видаляється</h2>
+  <ul>
+    <li>Записи розмови та повідомлень для вашого Instagram user ID</li>
+    <li>Пов’язані AI-логи діалогу</li>
+    <li>Сирі webhook payload, якщо ще зберігаються</li>
+  </ul>
+
+  <h2>Автоочищення</h2>
+  <p>Сирі webhook payload також очищуються автоматично (короткий TTL). Повне видалення персональних даних діалогу — за запитом вище.</p>
+
+  <hr />
+
+  <h1 lang="en">Data Deletion Instructions</h1>
+  <p class="meta" lang="en">Shop Assistant · Contact: <a href="mailto:melnikboro@gmail.com">melnikboro@gmail.com</a></p>
+
+  <p lang="en">
+    If you messaged an Instagram business account connected to <strong>Shop Assistant</strong>,
+    you may request deletion of related data: Instagram user ID, message texts, and conversation logs.
+  </p>
+
+  <div class="box" lang="en">
+    <strong>How to request deletion:</strong>
+    <ol>
+      <li>Email <a href="mailto:melnikboro@gmail.com?subject=Data%20deletion%20request">melnikboro@gmail.com</a>.</li>
+      <li>Use subject: <code>Data deletion request</code>.</li>
+      <li>Include:
+        <ul>
+          <li>your Instagram username or profile link;</li>
+          <li>the shop business account you messaged (if known);</li>
+          <li>approximate date of the conversation.</li>
+        </ul>
+      </li>
+      <li>We will locate records by Instagram user ID / conversation and delete them from the working database.</li>
+      <li>We will confirm by reply email.</li>
+    </ol>
+    <p><strong>Timing:</strong> typically within <strong>30 days</strong> of receiving the request (often sooner).</p>
+  </div>
+
+  <h2 lang="en">What is deleted</h2>
+  <ul lang="en">
+    <li>Conversation and message records for your Instagram user ID</li>
+    <li>Related AI conversation logs</li>
+    <li>Raw webhook payloads if still retained</li>
+  </ul>
+
+  <h2 lang="en">Automatic cleanup</h2>
+  <p lang="en">Raw webhook payloads are also purged on a short TTL. Full deletion of conversation personal data is done via the email request above.</p>
+</body>
+</html>
