@@ -17,7 +17,7 @@
   <p class="meta"><a href="index.html">Shop Assistant</a> · <a href="data-deletion.html">Data deletion</a> · <a href="terms.html">Terms</a></p>
 
   <h1>Політика конфіденційності</h1>
-  <p class="meta">Останнє оновлення: 10 грудня 2026 · Контакт: <a href="mailto:melnikboro@gmail.com">melnikboro@gmail.com</a></p>
+  <p class="meta">Останнє оновлення: 10 грудня 2026 (профіль IG) · Контакт: <a href="mailto:melnikboro@gmail.com">melnikboro@gmail.com</a></p>
 
   <p>
     Ця політика описує, як застосунок <strong>Shop Assistant</strong>
@@ -28,9 +28,11 @@
   <h2>1. Які дані збираємо</h2>
   <ul>
     <li>Instagram user ID відправника (технічний ідентифікатор з Meta webhook)</li>
+    <li>Ім’я та username (нік) профілю Instagram Messaging, отримані через офіційний User Profile API Meta</li>
+    <li>URL аватарки профілю (лише посилання на CDN Meta/Instagram; файл зображення на наших серверах не зберігаємо)</li>
     <li>Текст вхідних і вихідних повідомлень у діалозі</li>
     <li>Службові метадані повідомлень (message id, час, статус обробки)</li>
-    <li>За потреби — короткі логи викликів AI (модель, кількість токенів, помилки; без окремого профілю клієнта)</li>
+    <li>За потреби — короткі логи викликів AI (модель, кількість токенів, помилки)</li>
   </ul>
   <p>Ми не збираємо паролі Instagram і не отримуємо дані профілю поза офіційним Meta Graph API / webhooks.</p>
 
@@ -38,6 +40,7 @@
   <ul>
     <li>Автоматична відповідь на запити про товари, ціни та наявність з прайсу магазину</li>
     <li>Підтримка контексту короткого діалогу</li>
+    <li>Відображення імені, ніку та аватарки в захищеній адмінці для менеджера магазину</li>
     <li>Передача розмови менеджеру за запитом клієнта</li>
     <li>Діагностика помилок і дотримання вимог Meta</li>
   </ul>
@@ -53,6 +56,7 @@
   <h2>4. Строк зберігання</h2>
   <ul>
     <li>Тексти діалогів і ідентифікатори — доки потрібні для сервісу, зазвичай не довше <strong>90 днів</strong>, або до запиту на видалення</li>
+    <li>Кеш імені / username / URL аватарки — оновлюється періодично (типово до <strong>24 годин</strong>); URL фото з часом протермінується на стороні Meta</li>
     <li>Сирі payload webhook — очищуються автоматично (короткий TTL, зазвичай до <strong>7 днів</strong>)</li>
   </ul>
 
@@ -74,7 +78,7 @@
   <hr />
 
   <h1 lang="en">Privacy Policy</h1>
-  <p class="meta" lang="en">Last updated: 10 December 2026 · Contact: <a href="mailto:melnikboro@gmail.com">melnikboro@gmail.com</a></p>
+  <p class="meta" lang="en">Last updated: 10 December 2026 (IG profile fields) · Contact: <a href="mailto:melnikboro@gmail.com">melnikboro@gmail.com</a></p>
 
   <p lang="en">
     This policy explains how <strong>Shop Assistant</strong>
@@ -85,9 +89,11 @@
   <h2 lang="en">1. Data we collect</h2>
   <ul lang="en">
     <li>Instagram sender user ID (technical ID from Meta webhooks)</li>
+    <li>Instagram Messaging profile name and username via Meta’s official User Profile API</li>
+    <li>Profile picture URL only (Meta/Instagram CDN link; we do not store image files on our servers)</li>
     <li>Inbound and outbound message text in the conversation</li>
     <li>Message metadata (message id, timestamps, processing status)</li>
-    <li>When used — AI call logs (model, token counts, errors; no separate customer profile)</li>
+    <li>When used — AI call logs (model, token counts, errors)</li>
   </ul>
   <p lang="en">We do not collect Instagram passwords and we do not obtain profile data outside the official Meta Graph API / webhooks.</p>
 
@@ -95,6 +101,7 @@
   <ul lang="en">
     <li>Automated replies about products, prices, and availability from the shop price list</li>
     <li>Short conversation context</li>
+    <li>Showing name, username, and avatar in a protected shop-manager admin UI</li>
     <li>Handing the chat to a human manager when requested</li>
     <li>Troubleshooting and Meta platform compliance</li>
   </ul>
@@ -110,6 +117,7 @@
   <h2 lang="en">4. Retention</h2>
   <ul lang="en">
     <li>Conversation text and IDs — as needed for the service, typically no longer than <strong>90 days</strong>, or until a deletion request</li>
+    <li>Cached name / username / avatar URL — refreshed periodically (typically up to <strong>24 hours</strong>); avatar URLs expire on Meta’s side over time</li>
     <li>Raw webhook payloads — auto-purged (short TTL, typically up to <strong>7 days</strong>)</li>
   </ul>
 
